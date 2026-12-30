@@ -27,7 +27,7 @@
 
 ```yaml
 name        : Venkatesh Reddy K
-role        : SDE Intern @ Soven Developer
+role        : SDE Intern @ FraudTrace AI
 college     : Ramaiah Institute of Technology, Bangalore
 degree      : B.E. Information Science & Engineering (2024–2028)
 cgpa        : 9.45 / 10.00
